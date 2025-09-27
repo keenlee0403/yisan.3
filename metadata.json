@@ -1,0 +1,5 @@
+{
+  "name": "一三的试衣间 (Yisan's Fitting Room)",
+  "description": "An AI-powered virtual try-on tool. Users can upload a photo of themselves and a photo of an outfit to see a generated image of them wearing the clothes.",
+  "requestFramePermissions": []
+}
